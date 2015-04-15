@@ -28,7 +28,7 @@ These are the steps to configure your connector once you have built it with
 * Enter your UUID and Token, name your device, and click add
 * Go to the connect page, drop the device into your flow, and you're done!
 
-## Example Connector
+### Example Connector
 [Giphy GIF Getter](https://github.com/octoblu/gif-blu/blob/master/index.js) 
 
 
