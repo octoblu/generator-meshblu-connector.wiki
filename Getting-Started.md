@@ -1,8 +1,6 @@
 Welcome to the generator-meshblu-connector wiki!
 
-These are the steps to configure your connector once you have built it with
-
-`yo meshblu-connector`
+These are the steps to configure your connector once you have built it with `yo meshblu-connector`
 
 ### Building Your Connector
 * cd into the directory with your connector
