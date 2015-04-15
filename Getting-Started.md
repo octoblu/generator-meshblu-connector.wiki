@@ -1,6 +1,6 @@
 Welcome to the generator-meshblu-connector wiki!
 
-Here are the steps to get your connector up and running once you have initiated the connector with:
+These are the steps to get your connector up and running once you have initiated the connector with
 `yo meshblu-connector`
 
 ### Building Your Connector
