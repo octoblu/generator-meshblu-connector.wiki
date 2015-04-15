@@ -6,6 +6,8 @@ These are the steps to configure your connector once you have built it with `yo 
 * cd into the directory with your connector
 * Open up the index.js file
 * Edit the MESSAGE_SCHEMA and OPTIONS_SCHEMA to fit your parameters
+* MESSAGE_SCHEMA defines the structure of messages that the device can understand
+* OPTIONS_SCHEMA are used to set configuration properties at start time
 * In the Plugin.prototype.onConfig function, enter the code that you want to be executed when the device is configured
 * In the Plugin.prototype.onMessage function, define how you want your device to behave when it receives a message
 
