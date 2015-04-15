@@ -1,1 +1,1 @@
-[Tutorial: Building a custom meshblu device](https://github.com/octoblu/generator-meshblu-connector/wiki/Getting-Started)
+[Tutorial: Building a custom meshblu device](https://github.com/octoblu/generator-meshblu-connector/wiki/Tutorial:-Building-a-custom-meshblu-device)
